@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <title>Juego Adivinar Números</title>
+    <style>
+      body { font-family: Arial, sans-serif; padding: 20px; }
+      .lastResult { font-weight: bold; margin-top: 20px; }
+      .guesses, .lowOrHi { margin-top: 10px; }
+      button { margin-left: 5px; }
+    </style>
+</head>
+<body>
+
+    <h1>Adivina el número entre 1 y 100</h1>
+
+    <p class="guesses"></p>
+    <p class="lastResult"></p>
+    <p class="lowOrHi"></p>
+
+    <input type="number" class="guessField" min="1" max="100" />
+    <button class="guessSubmit">Adivinar</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
